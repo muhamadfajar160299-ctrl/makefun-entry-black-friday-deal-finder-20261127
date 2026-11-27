@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayFinder — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="49 real Black Friday and Cyber Monday deals, each checked on 27 Nov 2026 at its store, with search and filters that work.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <h1>Friday<em>Finder</em></h1>
+    <p class="tagline">Real Black Friday deals, checked today — not last year's prices in a new costume.</p>
+    <p class="checked-line" id="checked-line">Loading deal checks…</p>
+  </header>
+
+  <div id="list-view">
+    <section class="stats" aria-label="Sale summary">
+      <div class="stat"><b id="stat-deals">–</b><span>Deals checked</span></div>
+      <div class="stat"><b id="stat-avg">–</b><span>Average discount</span></div>
+      <div class="stat"><b id="stat-max">–</b><span>Deepest cut</span></div>
+      <div class="stat"><b id="stat-stores">–</b><span>Stores</span></div>
+      <div class="stat"><b id="stat-newlow">–</b><span>New lows</span></div>
+    </section>
+    <p class="best-strip">Deepest deal in the sale: <b id="stat-best">–</b></p>
+
+    <section class="controls" aria-label="Search and filters">
+      <input type="search" id="search" placeholder="Search a product or brand — try “airpods” or “lego”" aria-label="Search deals">
+      <select id="store-filter" aria-label="Filter by store">
+        <option value="all">All stores</option>
+      </select>
+      <select id="discount-filter" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+      <select id="signal-filter" aria-label="Filter by deal signal">
+        <option value="all">Any signal</option>
+        <option value="NEW LOW">New low only</option>
+        <option value="STRONG">Strong only</option>
+        <option value="ROUTINE">Routine only</option>
+      </select>
+      <select id="sort-filter" aria-label="Sort deals">
+        <option value="discount">Sort: biggest discount</option>
+        <option value="savings">Sort: most dollars saved</option>
+        <option value="price-low">Sort: lowest price</option>
+        <option value="price-high">Sort: highest price</option>
+        <option value="new-low">Sort: new lows first</option>
+      </select>
+      <button type="button" id="clear-filters">Clear</button>
+    </section>
+
+    <nav class="tabs" id="tabs" aria-label="Categories"></nav>
+    <p class="result-line" id="result-line">Loading deals…</p>
+    <main class="grid" id="grid"></main>
+
+    <section class="legend" aria-label="How to read the signals">
+      <h2>How to read the signal on each deal</h2>
+      <p><span class="sig sig-new">NEW LOW</span> — the lowest price ever tracked for this product.</p>
+      <p><span class="sig sig-strong">STRONG</span> — a genuinely strong price, well under the usual price.</p>
+      <p><span class="sig sig-routine">ROUTINE</span> — an ordinary sale price; the cut is small or the item goes on sale often.</p>
+      <p><span class="sig sig-inflated">INFLATED</span> — the usual price looks raised before the sale. None of today's deals carry this tag.</p>
+      <p>Every card shows when its price was checked and where it was read. Shop links open the store's search for that exact product.</p>
+    </section>
+  </div>
+
+  <section id="detail" hidden></section>
+
+  <footer>
+    <p id="footer-note"></p>
+    <p>FridayFinder is an independent deal guide. It is not affiliated with Amazon, Best Buy, Walmart or Target. Prices were checked on 27 Nov 2026 and move during the sale — always confirm the price at checkout.</p>
+  </footer>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
