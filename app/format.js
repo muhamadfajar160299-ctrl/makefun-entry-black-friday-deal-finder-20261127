@@ -1,30 +1,30 @@
-// Small formatting helpers for prices and discounts.
-export function money(value) {
-  return "$" + value.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).replace(/\.00$/, "");
+// Money and discount formatting. One job: turn numbers into the strings
+// the site shows, always the same way.
+export function money(n) {
+  const v = Number(n);
+  if (!Number.isFinite(v)) return "—";
+  const cents = Math.round(v * 100) % 100;
+  const whole = Math.floor(Math.abs(v)).toLocaleString("en-US");
+  const sign = v < 0 ? "-" : "";
+  return cents === 0 ? `${sign}$${whole}` : `${sign}$${whole}.${String(cents).padStart(2, "0")}`;
 }
 
-export function moneyExact(value) {
-  return "$" + value.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+export function pctOff(sale, was) {
+  const s = Number(sale);
+  const w = Number(was);
+  if (!Number.isFinite(s) || !Number.isFinite(w) || w <= 0 || s >= w) return 0;
+  return Math.round(((w - s) / w) * 100);
 }
 
-export function discountPct(deal) {
-  return Math.round((1 - deal.sale / deal.was) * 100);
+export function saved(sale, was) {
+  const s = Number(sale);
+  const w = Number(was);
+  if (!Number.isFinite(s) || !Number.isFinite(w) || w <= s) return 0;
+  return Math.round((w - s) * 100) / 100;
 }
 
-export function savedAmount(deal) {
-  return deal.was - deal.sale;
-}
-
-export function signalClass(signal) {
-  if (signal === "NEW LOW") return "sig-new";
-  if (signal === "STRONG") return "sig-strong";
-  if (signal === "ROUTINE") return "sig-routine";
-  return "sig-inflated";
-}
-
-export function signalBlurb(signal) {
-  if (signal === "NEW LOW") return "Lowest price ever tracked";
-  if (signal === "STRONG") return "A genuinely strong price";
-  if (signal === "ROUTINE") return "An ordinary sale price";
-  return "Usual price was raised first";
+export function signalLabel(signal) {
+  if (signal === "NEW LOW") return "New low";
+  if (signal === "STRONG") return "Strong deal";
+  return "Routine sale";
 }

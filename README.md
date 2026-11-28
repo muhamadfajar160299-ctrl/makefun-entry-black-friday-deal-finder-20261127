@@ -4,16 +4,24 @@
 
 # FridayFinder — Real Black Friday Deals, Checked Today
 
-A static deal finder for Black Friday and Cyber Monday 2026. It lists 49 real
-deals from Amazon, Best Buy, Walmart and Target — every price read on
-27 Nov 2026 (19:00 WIB) from the named store or the deals source named on the
+A static deal finder for Black Friday and Cyber Monday 2026. It lists 46 real
+deals from Amazon, Best Buy, Walmart and Target — every price re-checked on
+28 Nov 2026 (14:30 WIB) from the named store or the deals source named on the
 deal — with search, filters by category, store, discount and deal signal,
-sorting, and a detail page for every deal.
+sorting, a detail page for every deal, and a cross-store comparison view.
+
+Every deal links to the product's own page at that store — never a search.
+16 products are sold at two or more of the four stores, and the comparison
+view puts the same product side by side with each store's price, so the
+cheapest store is visible at a glance. Where a store's price is reported by a
+deals source but no product page could be verified, the price is shown
+without a link and labelled as reported.
 
 Each deal carries an honest signal: **NEW LOW** (lowest price ever tracked),
-**STRONG** (a genuinely strong price), **ROUTINE** (an ordinary sale price) or
-**INFLATED** (usual price raised first — none of today's deals carry it), plus
-one line of evidence and the source the price was read from.
+**STRONG** (a genuinely strong price) or **ROUTINE** (an ordinary sale price),
+plus one line of evidence and the source the price was read from. Three deals
+from the 27 Nov list did not survive re-checking (no verifiable product page
+or live price) and are not listed.
 
 ## Run it
 
@@ -24,7 +32,7 @@ cd app && python3 -m http.server 8080
 ```
 
 No build step, no network requests: every script, style and deal lives under
-`app/`. Shop links open the store's search for the exact product.
+`app/`.
 
 ## Hand in
 

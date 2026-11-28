@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "checkedAt": "2026-11-28T07:30:00Z",
+    "checkedLabel": "Checked 28 Nov 2026, 14:30 WIB",
+    "title": "FridayFinder — Real Black Friday Deals, Checked Today",
+    "note": "Every price re-checked on 28 Nov 2026 against deal roundups (9to5Mac, The Verge, CNN, MacRumors, Slickdeals, DealNews, PC Guide) and store listings. Prices move during Black Friday — the store page is the final word.",
+    "droppedNote": "Three deals from our 27 Nov list did not survive re-checking on 28 Nov and are not listed: the MacBook Air M5 1TB (no verifiable product page), the Blink Outdoor 4 + doorbell bundle (two different bundles share the $27.99 price and neither product page could be verified), and the LEGO DUPLO garden set (its $10 price was an early-sale offer that expired; the live price is $19.96, no discount). We would rather list fewer deals than link to a price we cannot verify."
+  },
+  "stores": ["Amazon", "Best Buy", "Walmart", "Target"],
+  "categories": [
+    { "id": "tech", "label": "Tech" },
+    { "id": "tv", "label": "TVs" },
+    { "id": "audio", "label": "Audio" },
+    { "id": "smart", "label": "Smart Home" },
+    { "id": "gaming", "label": "Gaming" },
+    { "id": "home", "label": "Home" }
+  ],
+  "products": [
+    {
+      "id": "airpods-pro-3",
+      "name": "Apple AirPods Pro 3",
+      "category": "audio",
+      "blurb": "Apple's newest earbuds with heart-rate sensing and live translation.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $149 at Amazon and Walmart; $149.99 at Best Buy and Target.",
+      "source": "The Verge / CNN, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 149, "was": 249, "url": "https://www.amazon.com/dp/B0FQFB8FMG", "source": "9to5Mac, 23 Nov" },
+        { "store": "Walmart", "sale": 149, "was": 249, "url": null, "source": "The Verge, 27 Nov" },
+        { "store": "Best Buy", "sale": 149.99, "was": 249, "url": null, "source": "The Verge, 27 Nov" },
+        { "store": "Target", "sale": 149.99, "was": 249, "url": null, "source": "CNN, 27 Nov" }
+      ]
+    },
+    {
+      "id": "watch-series-12",
+      "name": "Apple Watch Series 12 42mm GPS",
+      "category": "tech",
+      "blurb": "Apple's latest watch — bigger display, faster chip, sleep and health tracking.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $299 at Amazon, Best Buy and Walmart; $299.99 at Target.",
+      "source": "CNN / MacRumors, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 299, "was": 399, "url": "https://www.amazon.com/dp/B0HJ9ZXCSD", "source": "MacObserver, 25 Nov" },
+        { "store": "Best Buy", "sale": 299, "was": 399, "url": null, "source": "CNN, 27 Nov" },
+        { "store": "Walmart", "sale": 299, "was": 399, "url": null, "source": "Slickdeals, 27 Nov" },
+        { "store": "Target", "sale": 299.99, "was": 399, "url": null, "source": "CNN, 27 Nov" }
+      ]
+    },
+    {
+      "id": "watch-se-3",
+      "name": "Apple Watch SE 3 40mm GPS",
+      "category": "tech",
+      "blurb": "The budget Apple Watch — same health sensors, lighter price.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $179 at all four stores.",
+      "source": "CNN / MacRumors / 9to5Toys, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 179, "was": 249, "url": "https://www.amazon.com/dp/B0HJ9ZNRKT", "note": "Starlight / Sand band (MJKR4LW/A)", "source": "9to5Mac, 27 Nov" },
+        { "store": "Best Buy", "sale": 179, "was": 249, "url": null, "source": "CNN, 27 Nov" },
+        { "store": "Walmart", "sale": 179, "was": 249, "url": null, "source": "BlackFriday.com, 27 Nov" },
+        { "store": "Target", "sale": 179, "was": 249, "url": null, "source": "IGN, 27 Nov" }
+      ]
+    },
+    {
+      "id": "watch-ultra-4",
+      "name": "Apple Watch Ultra 4",
+      "category": "tech",
+      "blurb": "Apple's rugged flagship watch — titanium, brightest display, longest battery.",
+      "signal": "NEW LOW",
+      "evidence": "Now $649.99, down from $699.99 earlier this week — lowest ever.",
+      "source": "Slickdeals / rrtechpulse, 25–26 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 649.99, "was": 799, "url": "https://www.amazon.com/dp/B0HJB42BMK", "source": "Slickdeals, 25 Nov" }
+      ]
+    },
+    {
+      "id": "airtag-2",
+      "name": "Apple AirTag 2 (1-pack)",
+      "category": "tech",
+      "blurb": "Apple's new tracker — louder speaker, longer range, works with Find My.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $18, down from $29.",
+      "source": "MacRumors / The Verge, 26–27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 18, "was": 29, "url": "https://www.amazon.com/dp/B0GJTFXNRX", "source": "The Verge, 27 Nov" }
+      ]
+    },
+    {
+      "id": "macbook-air-m5-512",
+      "name": "Apple MacBook Air 13-inch M5, 16GB / 512GB",
+      "category": "tech",
+      "blurb": "Apple's lightest laptop with the M5 chip — 18-hour battery, fanless.",
+      "signal": "NEW LOW",
+      "evidence": "Best Buy Midnight $999 — $300 off list. Amazon matches at $999 (9to5Mac, 27 Nov).",
+      "source": "Best Buy listing crawled 28 Nov; 9to5Mac, 27 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 999, "was": 1299, "url": "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-memory-512gb-ssd-midnight/JJGCQLKXL7/sku/6397846", "note": "Midnight; Starlight, Silver and Sky Blue $1,049", "source": "Best Buy, crawled 28 Nov" },
+        { "store": "Amazon", "sale": 999, "was": 1299, "url": null, "source": "9to5Mac, 27 Nov" },
+        { "store": "Walmart", "sale": 1049, "was": 1299, "url": null, "source": "Slickdeals, 26 Nov" }
+      ]
+    },
+    {
+      "id": "macbook-pro-m6",
+      "name": "Apple MacBook Pro 14-inch M6, 16GB / 1TB",
+      "category": "tech",
+      "blurb": "The brand-new M6 Pro — 12-core CPU/GPU, Liquid Retina XDR, 24-hour battery.",
+      "signal": "NEW LOW",
+      "evidence": "First-ever cut on the new M6 Pro — $1,749 at Best Buy (Silver) and Amazon, $250 off.",
+      "source": "Best Buy listing crawled 28 Nov; 9to5Mac, 27 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 1749, "was": 1999, "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m6-chip-with-12-core-cpu-and-12-core-gpu-16gb-memory-1tb-ssd-silver/JJGCQYK3W7/sku/6565886", "note": "Silver; Space Black $1,849", "source": "Best Buy, crawled 28 Nov" },
+        { "store": "Amazon", "sale": 1749, "was": 1999, "url": null, "source": "9to5Mac, 27 Nov" }
+      ]
+    },
+    {
+      "id": "ipad-mini-oled",
+      "name": "Apple iPad mini OLED",
+      "category": "tech",
+      "blurb": "The small iPad, now with an OLED display.",
+      "signal": "ROUTINE",
+      "evidence": "The $599 price is gone — Midnight is no longer available at that price. $669 is only 4% under list.",
+      "source": "9to5Mac / Slickdeals, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 669, "was": 699, "url": "https://www.amazon.com/dp/B0HPC1JLCQ", "note": "Midnight $599 no longer available", "source": "9to5Mac, 27 Nov" }
+      ]
+    },
+    {
+      "id": "ipad-a16",
+      "name": "Apple iPad A16 11-inch",
+      "category": "tech",
+      "blurb": "The entry iPad — A16 chip, 11-inch display, works with Apple Pencil.",
+      "signal": "STRONG",
+      "evidence": "Strong — $379, $70 under list.",
+      "source": "MacRumors / Macworld, 25–27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 379, "was": 449, "url": "https://www.amazon.com/dp/B0DZ75TN5F", "source": "Macworld, 27 Nov" }
+      ]
+    },
+    {
+      "id": "samsung-9100-pro-2tb",
+      "name": "Samsung 9100 Pro 2TB NVMe SSD",
+      "category": "tech",
+      "blurb": "Samsung's fastest consumer SSD — PCIe 5.0, up to 14,800 MB/s reads.",
+      "signal": "STRONG",
+      "evidence": "Strong — $349.99 at Amazon and Best Buy; Walmart asks $379.99.",
+      "source": "PC Guide, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 349.99, "was": 679.97, "url": "https://www.amazon.com/dp/B0DX2DPJZ5", "source": "PC Guide, 27 Nov" },
+        { "store": "Best Buy", "sale": 349.99, "was": 679.97, "url": null, "source": "Best Buy listing, 27 Nov" },
+        { "store": "Walmart", "sale": 379.99, "was": 679.97, "url": null, "source": "TRGaming, 27 Nov" }
+      ]
+    },
+    {
+      "id": "galaxy-s26-fe",
+      "name": "Samsung Galaxy S26 FE 128GB (Unlocked)",
+      "category": "tech",
+      "blurb": "Samsung's fan-edition phone — flagship chip, big battery, unlocked.",
+      "signal": "STRONG",
+      "evidence": "Strong — $499.99, $200 under list.",
+      "source": "Best Buy listing, 27 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 499.99, "was": 699.99, "url": "https://www.bestbuy.com/product/samsung-galaxy-s26-fe-128gb-unlocked-graphite/JJGRF3V6G5/sku/6687704", "source": "Best Buy, 27 Nov" }
+      ]
+    },
+    {
+      "id": "kindle-paperwhite",
+      "name": "Amazon Kindle Paperwhite 16GB (2024)",
+      "category": "tech",
+      "blurb": "The waterproof e-reader with a glare-free 6.8-inch display.",
+      "signal": "STRONG",
+      "evidence": "Strong — $129.99 for the 2024 12th-gen model; the new 2026 model is $199.99.",
+      "source": "Target listing, crawled 26 Nov 2026",
+      "stores": [
+        { "store": "Target", "sale": 129.99, "was": 199.99, "url": "https://www.target.com/p/amazon-kindle-paperwhite-2024-raspberry/-/A-93320267", "note": "2024 12th-gen model; new 2026 model $199.99", "source": "Target, 26 Nov" }
+      ]
+    },
+    {
+      "id": "lg-b6-65",
+      "name": "LG B6 65-inch OLED 4K TV",
+      "category": "tv",
+      "blurb": "LG's budget OLED — perfect blacks, webOS, great for movies and games.",
+      "signal": "STRONG",
+      "evidence": "Price moved up — Amazon is now $1,200 (CNN, 27 Nov); Best Buy still lists $999.99.",
+      "source": "CNN, 27 Nov 2026; The Gadgeteer",
+      "stores": [
+        { "store": "Best Buy", "sale": 999.99, "was": 1999.99, "url": null, "source": "The Gadgeteer, 27 Nov" },
+        { "store": "Amazon", "sale": 1200, "was": 1999.99, "url": "https://www.amazon.com/dp/B0GRKHPSZK", "source": "CNN, 27 Nov" }
+      ]
+    },
+    {
+      "id": "sony-bravia-6-65",
+      "name": "Sony Bravia 6 65-inch 4K TV",
+      "category": "tv",
+      "blurb": "Sony's 4K LED with XR processing — vivid colour, Google TV built in.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $1,198, $802 under list.",
+      "source": "PC Guide / How-To Geek, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 1198, "was": 1999.99, "url": "https://www.amazon.com/dp/B0HB8PKJG4", "source": "PC Guide, 27 Nov" }
+      ]
+    },
+    {
+      "id": "samsung-s90h-65",
+      "name": "Samsung S90H 65-inch OLED 4K TV",
+      "category": "tv",
+      "blurb": "Samsung's glare-free OLED — bright-room friendly, 165Hz, four HDMI 2.1 ports.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $1,397.99, $500 under Amazon's list.",
+      "source": "DealsSpy / PC Guide, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 1397.99, "was": 1897.99, "url": "https://www.amazon.com/dp/B0GPY4Y2VF", "source": "DealsSpy, 27 Nov" }
+      ]
+    },
+    {
+      "id": "tcl-65-fire-tv",
+      "name": "TCL 65-inch S4CF 4K Fire TV (2026)",
+      "category": "tv",
+      "blurb": "Big-screen 4K with Fire TV built in — HDR, voice remote, great value.",
+      "signal": "STRONG",
+      "evidence": "Strong — $229.99, 51% under list.",
+      "source": "Best Buy listing, 27 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 229.99, "was": 469.99, "url": "https://www.bestbuy.com/product/tcl-65-s4cf-series-4k-uhd-hdr-smart-tv-with-fire-tv-2026/J36QYTHZVP/sku/6687112", "source": "Best Buy, 27 Nov" }
+      ]
+    }
+,
+    {
+      "id": "insignia-65-fire-tv",
+      "name": "Insignia 65-inch F50 LED 4K Fire TV",
+      "category": "tv",
+      "blurb": "Budget 65-inch 4K with Fire TV and Alexa voice remote.",
+      "signal": "STRONG",
+      "evidence": "Strong — $300.99 (up $1 from $299.99), 33% under list.",
+      "source": "Best Buy listing, 27 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 300.99, "was": 449.99, "url": "https://www.bestbuy.com/product/insignia-65-class-f50-series-led-4k-uhd-smart-fire-tv/J2FPJKSV7Z/sku/6607819", "source": "Best Buy, 27 Nov" }
+      ]
+    },
+    {
+      "id": "lg-b6e-55",
+      "name": "LG B6E 55-inch OLED 4K TV",
+      "category": "tv",
+      "blurb": "LG OLED with perfect blacks and vivid colour — Best Buy's B6E variant.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $699.99, half price. Best Buy's B6E variant.",
+      "source": "Best Buy listing / The Gadgeteer, 27 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 699.99, "was": 1399.99, "url": "https://www.bestbuy.com/product/lg-55-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZ7PZ/sku/6680628", "note": "Best Buy B6E variant", "source": "Best Buy, 27 Nov" }
+      ]
+    },
+    {
+      "id": "lg-b6-48",
+      "name": "LG B6 48-inch OLED 4K TV",
+      "category": "tv",
+      "blurb": "Small-room OLED — the same perfect blacks in a 48-inch size.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $599.99, half price.",
+      "source": "Best Buy listing, 27 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 599.99, "was": 1199.99, "url": "https://www.bestbuy.com/product/lg-48-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026/JJ8VPZZCTJ/sku/6679051", "source": "Best Buy, 27 Nov" }
+      ]
+    },
+    {
+      "id": "hisense-65-roku",
+      "name": "Hisense 65-inch H5R1 4K Roku TV (2026)",
+      "category": "tv",
+      "blurb": "65-inch 4K with Roku built in — Dolby Vision, AI upscaling, game mode.",
+      "signal": "STRONG",
+      "evidence": "Strong — $228, 43% under list.",
+      "source": "Walmart listing, crawled 26 Nov 2026",
+      "stores": [
+        { "store": "Walmart", "sale": 228, "was": 398, "url": "https://www.walmart.com/ip/Hisense-65-Class-H5R1-Series-4K-UHD-HDR-Smart-Roku-TV-65H5R1-2026-Model-Full-Array-LED-Dolby-Vision-AI-4K-Upscaler-Game-Mode-Plus-DTS-Virtual-X-Noise/20206324665", "source": "Walmart, crawled 26 Nov" }
+      ]
+    },
+    {
+      "id": "beats-360",
+      "name": "Beats 360 Over-Ear Noise-Cancelling Headphones",
+      "category": "audio",
+      "blurb": "Beats' new flagship over-ear — swappable cushions, spatial audio, 32-hour battery.",
+      "signal": "NEW LOW",
+      "evidence": "First cut ever — $249.99 at Best Buy; Amazon matches at $249.",
+      "source": "Best Buy listing; Consequence, 25 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 249.99, "was": 349.99, "url": "https://www.bestbuy.com/product/beats-360-over-the-ear-headphones-with-performance-knit-cushions-black/JJGCQPJ53G/sku/6397388", "source": "Best Buy, 27 Nov" },
+        { "store": "Amazon", "sale": 249, "was": 349.99, "url": null, "source": "Consequence, 25 Nov" }
+      ]
+    },
+    {
+      "id": "airpods-max-2",
+      "name": "Apple AirPods Max 2",
+      "category": "audio",
+      "blurb": "Apple's over-ear flagship — computational audio, USB-C, 20-hour battery.",
+      "signal": "STRONG",
+      "evidence": "Strong — $419, $130 under list.",
+      "source": "9to5Mac / CNN, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 419, "was": 549, "url": "https://www.amazon.com/dp/B0GSS72GZJ", "source": "9to5Mac, 27 Nov" }
+      ]
+    },
+    {
+      "id": "jbl-tune-730bt",
+      "name": "JBL Tune 730BT Wireless Headphones",
+      "category": "audio",
+      "blurb": "JBL on-ear with 76-hour battery and Pure Bass sound.",
+      "signal": "STRONG",
+      "evidence": "Strong — $49.95, 44% under list.",
+      "source": "Android Authority / IGN Deals, 24–26 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 49.95, "was": 90, "url": "https://www.amazon.com/dp/B0GMSPQWJH", "note": "White variant; all colours $49.95", "source": "IGN Deals, 24 Nov" }
+      ]
+    },
+    {
+      "id": "sonos-era-100",
+      "name": "Sonos Era 100 Smart Speaker",
+      "category": "audio",
+      "blurb": "Room-filling smart speaker with Alexa and AirPlay 2.",
+      "signal": "STRONG",
+      "evidence": "Strong — $179, $40 under list.",
+      "source": "The Gadgeteer / SanePrice, 26–28 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 179, "was": 219, "url": "https://www.amazon.com/dp/B0BW34LCB8", "source": "SanePrice, 28 Nov" }
+      ]
+    },
+    {
+      "id": "sony-xm5",
+      "name": "Sony WH-1000XM5 Noise-Cancelling Headphones (Black)",
+      "category": "audio",
+      "blurb": "Sony's flagship ANC headphones — industry-leading noise cancelling, 30-hour battery.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $169.99 at Amazon and Best Buy (Black). Silver and blue are marketplace-priced — buy Black.",
+      "source": "Best Buy listing, 27 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 169.99, "was": 398, "url": "https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-black/J7XSRH5CXG/sku/6505727", "note": "Black — silver and blue are marketplace-priced", "source": "Best Buy, 27 Nov" },
+        { "store": "Amazon", "sale": 169.99, "was": 398, "url": null, "source": "Best Buy ad / DealRadar, 27 Nov" }
+      ]
+    },
+    {
+      "id": "beats-studio-pro",
+      "name": "Beats Studio Pro Over-Ear Headphones",
+      "category": "audio",
+      "blurb": "Beats' studio over-ear — fully adaptive ANC, spatial audio, USB-C audio.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $99 at Walmart (Matte White, White, Black); $149 elsewhere. Walmart is $50 cheaper.",
+      "source": "PhoneArena / DealNews, 23–27 Nov 2026",
+      "stores": [
+        { "store": "Walmart", "sale": 99, "was": 299, "url": "https://www.walmart.com/ip/Beats-by-Dr-Dre-Studio-Pro-Over-Ear-Wireless-Bluetooth-Headphones-Navy/2857827219", "note": "Matte White, White and Black only; other colours $149.95", "source": "DealNews, 27 Nov" },
+        { "store": "Amazon", "sale": 149, "was": 299, "url": null, "source": "PhoneArena, 23 Nov" },
+        { "store": "Best Buy", "sale": 149.99, "was": 299, "url": null, "source": "The Shortcut, 27 Nov" },
+        { "store": "Target", "sale": 149.99, "was": 299, "url": null, "source": "The Shortcut, 27 Nov" }
+      ]
+    },
+    {
+      "id": "bose-quietcomfort",
+      "name": "Bose QuietComfort Wireless Noise-Cancelling Headphones",
+      "category": "audio",
+      "blurb": "Bose's classic comfort-first ANC headphones — 24-hour battery.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $169.99 at Target; $169 at Amazon, Best Buy and Walmart.",
+      "source": "Target listing, crawled 27 Nov 2026",
+      "stores": [
+        { "store": "Target", "sale": 169.99, "was": 359.99, "url": "https://www.target.com/p/bose-quietcomfort-bluetooth-wireless-noise-cancelling-headphones-blue-dusk/-/A-92407081", "source": "Target, 27 Nov" },
+        { "store": "Amazon", "sale": 169, "was": 359.99, "url": null, "source": "Slickdeals, 27 Nov" },
+        { "store": "Best Buy", "sale": 169, "was": 359.99, "url": null, "source": "MacRumors, 27 Nov" },
+        { "store": "Walmart", "sale": 169, "was": 359.99, "url": null, "source": "PopSci, 27 Nov" }
+      ]
+    },
+    {
+      "id": "beats-solo-4",
+      "name": "Beats Solo 4 On-Ear Headphones",
+      "category": "audio",
+      "blurb": "Beats' on-ear classic — 50-hour battery, spatial audio, USB-C.",
+      "signal": "STRONG",
+      "evidence": "Strong — $79.99 at Target (Pink and Warm White); Black and Slate Blue are $99.99.",
+      "source": "USA Today, 27 Nov 2026",
+      "stores": [
+        { "store": "Target", "sale": 79.99, "was": 199.99, "url": "https://www.target.com/p/beats-solo-4-bluetooth-wireless-on-ear-headphones-warm-white/-/A-93124207", "note": "Pink and Warm White only; Black and Slate Blue $99.99", "source": "USA Today, 27 Nov" }
+      ]
+    },
+    {
+      "id": "ring-doorbell-2k",
+      "name": "Ring Video Doorbell 2K",
+      "category": "smart",
+      "blurb": "Ring's sharpest doorbell — 2K head-to-toe video, motion alerts, Alexa.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $40, 60% under list.",
+      "source": "DealNews / 9to5Toys, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 40, "was": 100, "url": "https://www.amazon.com/dp/B0FHJ7TKZM", "source": "DealNews, 27 Nov" }
+      ]
+    },
+    {
+      "id": "echo-spot",
+      "name": "Amazon Echo Spot (2024)",
+      "category": "smart",
+      "blurb": "Smart alarm clock with Alexa — customisable display, big sound for its size.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $44.99, 59% under list.",
+      "source": "DealNews / Gizmodo, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 44.99, "was": 110, "url": "https://www.amazon.com/dp/B0BFC7WQ6R", "source": "Gizmodo, 27 Nov" }
+      ]
+    },
+    {
+      "id": "roku-stick-hd",
+      "name": "Roku Streaming Stick HD",
+      "category": "smart",
+      "blurb": "The cheapest way to turn any TV smart — 4K-ready streaming stick.",
+      "signal": "STRONG",
+      "evidence": "Strong — $19, 37% under list.",
+      "source": "DealNews, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 19, "was": 29.99, "url": "https://www.amazon.com/dp/B0DXXYS4BJ", "source": "DealNews, 27 Nov" }
+      ]
+    },
+    {
+      "id": "ecobee-premium",
+      "name": "Ecobee Smart Thermostat Premium",
+      "category": "smart",
+      "blurb": "Smart thermostat with room sensors — saves energy, works with Alexa and Siri.",
+      "signal": "STRONG",
+      "evidence": "Strong — $209.99, $50 under list.",
+      "source": "MacObserver / DealNews, 26–27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 209.99, "was": 260, "url": "https://www.amazon.com/dp/B09XXS48P8", "source": "DealNews, 27 Nov" }
+      ]
+    }
+,
+    {
+      "id": "dualsense",
+      "name": "PlayStation DualSense Wireless Controller (Galactic Purple)",
+      "category": "gaming",
+      "blurb": "Sony's PS5 controller — haptics, adaptive triggers, built-in mic.",
+      "signal": "STRONG",
+      "evidence": "Strong — $54.99 at Amazon, Best Buy and Target; Walmart has it for $54.",
+      "source": "Best Buy listing / Slickdeals, 27 Nov 2026",
+      "stores": [
+        { "store": "Best Buy", "sale": 54.99, "was": 74.99, "url": "https://www.bestbuy.com/product/sony-interactive-entertainment-dualsense-wireless-controller-for-ps5-pc-mac-mobile-galactic-purple/JXHQ37TSPZ/sku/6497953", "source": "Best Buy, 27 Nov" },
+        { "store": "Walmart", "sale": 54, "was": 74.99, "url": null, "source": "Slickdeals, 27 Nov" },
+        { "store": "Amazon", "sale": 54.99, "was": 74.99, "url": null, "source": "FullCleared, 27 Nov" },
+        { "store": "Target", "sale": 54.99, "was": 74.99, "url": null, "source": "Slickdeals, 27 Nov" }
+      ]
+    },
+    {
+      "id": "switch-2-bundle",
+      "name": "Nintendo Switch 2 + Mario Kart World Bundle",
+      "category": "gaming",
+      "blurb": "Nintendo's new console with Mario Kart World included.",
+      "signal": "ROUTINE",
+      "evidence": "Routine — $499.99, only 9% under list; the same price at all four stores.",
+      "source": "Target listing, crawled 28 Nov 2026",
+      "stores": [
+        { "store": "Target", "sale": 499.99, "was": 549.99, "url": "https://www.target.com/p/nintendo-switch-2-mario-kart-world-bundle/-/A-1013129025", "source": "Target, 28 Nov" },
+        { "store": "Amazon", "sale": 499, "was": 549.99, "url": null, "source": "The Shortcut, 27 Nov" },
+        { "store": "Walmart", "sale": 499, "was": 549.99, "url": null, "source": "TweakTown, 27 Nov" },
+        { "store": "Best Buy", "sale": 499.99, "was": 549.99, "url": null, "source": "Nintendo announcement" }
+      ]
+    },
+    {
+      "id": "mario-odyssey",
+      "name": "Super Mario Odyssey (Nintendo Switch)",
+      "category": "gaming",
+      "blurb": "Mario's globe-trotting 3D adventure — one of the best Switch games ever.",
+      "signal": "STRONG",
+      "evidence": "The $30 figure in old roundups is stale — Target's live price is $47.99, 20% under list.",
+      "source": "Target listing, crawled 28 Nov 2026",
+      "stores": [
+        { "store": "Target", "sale": 47.99, "was": 59.99, "url": "https://www.target.com/p/super-mario-odyssey-nintendo-switch/-/A-82532944", "note": "Physical; digital $59.99", "source": "Target, 28 Nov" }
+      ]
+    },
+    {
+      "id": "nba-2k27",
+      "name": "NBA 2K27 (PlayStation 5)",
+      "category": "gaming",
+      "blurb": "The latest NBA 2K — MyCareer, MyTeam and online play on PS5.",
+      "signal": "STRONG",
+      "evidence": "Strong — $29.99, 56% under list.",
+      "source": "Target listing, crawled 28 Nov 2026",
+      "stores": [
+        { "store": "Target", "sale": 29.99, "was": 67.99, "url": "https://www.target.com/p/mcb-27-playstation-5/-/A-1012695231", "source": "Target, 28 Nov" }
+      ]
+    },
+    {
+      "id": "ninja-flip",
+      "name": "Ninja Flip Toaster Oven & Air Fryer",
+      "category": "home",
+      "blurb": "Toaster oven and air fryer in one — flips up to save counter space.",
+      "signal": "STRONG",
+      "evidence": "Strong — $139.99, 44% under list.",
+      "source": "DealNews, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 139.99, "was": 249.99, "url": "https://www.amazon.com/dp/B0D1CXL52G", "source": "DealNews, 27 Nov" }
+      ]
+    },
+    {
+      "id": "keurig-k-duo",
+      "name": "Keurig K-Duo Coffee Maker",
+      "category": "home",
+      "blurb": "Single-serve pods and a full carafe in one machine.",
+      "signal": "STRONG",
+      "evidence": "Strong — $129.99, 41% under list.",
+      "source": "DealNews, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 129.99, "was": 219.99, "url": "https://www.amazon.com/dp/B0D8LXRHQ8", "source": "DealNews, 27 Nov" }
+      ]
+    },
+    {
+      "id": "dyson-v9",
+      "name": "Dyson V9 Motorbar Cordless Vacuum",
+      "category": "home",
+      "blurb": "Dyson's newest cordless — Motorbar head, up to 60 minutes of run time.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $269.95 at Amazon; $270 at Best Buy and Walmart.",
+      "source": "9to5Toys / CNN, 24–27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 269.95, "was": 599.99, "url": "https://www.amazon.com/dp/B0FCVM3PZN", "source": "9to5Toys, 24 Nov" },
+        { "store": "Best Buy", "sale": 270, "was": 599.99, "url": null, "source": "CNN, 27 Nov" },
+        { "store": "Walmart", "sale": 270, "was": 599.99, "url": null, "source": "CNN, 27 Nov" }
+      ]
+    },
+    {
+      "id": "kitchenaid-artisan",
+      "name": "KitchenAid Artisan 5-Qt Stand Mixer",
+      "category": "home",
+      "blurb": "The classic stand mixer — 5-quart bowl, 10 speeds, endless attachments.",
+      "signal": "STRONG",
+      "evidence": "Strong — $349.99 at all four stores.",
+      "source": "GearReveal / Koupon.ai, 26–27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 349.99, "was": 499.99, "url": "https://www.amazon.com/dp/B01H424IU4", "source": "GearReveal, 26 Nov" },
+        { "store": "Best Buy", "sale": 349.99, "was": 499.99, "url": null, "source": "Koupon.ai, 27 Nov" },
+        { "store": "Walmart", "sale": 349.99, "was": 499.99, "url": null, "source": "Koupon.ai, 27 Nov" },
+        { "store": "Target", "sale": 349.99, "was": 499.99, "url": null, "source": "The Inventory, 27 Nov" }
+      ]
+    },
+    {
+      "id": "breville-barista-pro",
+      "name": "Breville Barista Pro Espresso Machine",
+      "category": "home",
+      "blurb": "Cafe espresso at home — built-in grinder, 3-second heat-up.",
+      "signal": "STRONG",
+      "evidence": "The $564.95 lightning deal expired; $629.95 is the standing Black Friday price, 26% off.",
+      "source": "theespressoreport / SanePrice, 27 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 629.95, "was": 849.95, "url": "https://www.amazon.com/dp/B08133HX34", "source": "theespressoreport, 27 Nov" }
+      ]
+    },
+    {
+      "id": "roborock-saros-20",
+      "name": "Roborock Saros 20 Robot Vacuum & Mop",
+      "category": "home",
+      "blurb": "Flagship robot vacuum — auto-empty dock, obstacle avoidance, mopping.",
+      "signal": "NEW LOW",
+      "evidence": "Lowest ever — $989.99, $610 under list.",
+      "source": "DealNews / Vacuum Wars, 27–28 Nov 2026",
+      "stores": [
+        { "store": "Amazon", "sale": 989.99, "was": 1600, "url": "https://www.amazon.com/dp/B0G64MM1HM", "source": "Vacuum Wars, 28 Nov" }
+      ]
+    },
+    {
+      "id": "kitchenaid-deluxe",
+      "name": "KitchenAid Deluxe 4.5-Qt Stand Mixer (KSM97)",
+      "category": "home",
+      "blurb": "The Deluxe tilt-head mixer — 4.5-quart stainless bowl, 10 speeds.",
+      "signal": "STRONG",
+      "evidence": "Strong — $279 at Walmart, $171 under list.",
+      "source": "Walmart listing / Fashlyst, 24–27 Nov 2026",
+      "stores": [
+        { "store": "Walmart", "sale": 279, "was": 449.99, "url": "https://www.walmart.com/ip/KitchenAid-Deluxe-Series-4-5-Quart-Tilt-Head-Stand-Mixer-with-Stainless-Bowl-Dried-Rose-KSM97DR/2859163109", "note": "Dried Rose; Contour Silver variant also available", "source": "Walmart, crawled 19 Nov" }
+      ]
+    },
+    {
+      "id": "dyson-v8",
+      "name": "Dyson V8 Cyclone + Car Cleaning Kit",
+      "category": "home",
+      "blurb": "Dyson's lightweight cordless with the car cleaning kit included.",
+      "signal": "STRONG",
+      "evidence": "Strong — $279 at Amazon (CNN, 27 Nov); $299.99 at Best Buy, Walmart and Target.",
+      "source": "CNN, 27 Nov 2026; Koupon.ai, 28 Nov",
+      "stores": [
+        { "store": "Amazon", "sale": 279, "was": 449.99, "url": null, "source": "CNN, 27 Nov" },
+        { "store": "Walmart", "sale": 299.99, "was": 449.99, "url": "https://www.walmart.com/ip/Dyson-V8-Cyclone-Car-Cleaning-Kit-Cordless-Vacuum-Black-Khaki-New-Newest-Gen/20035273229", "note": "Cyclone + Car Cleaning Kit bundle; plain V8 also $299.99", "source": "Koupon.ai, 28 Nov" },
+        { "store": "Best Buy", "sale": 299.99, "was": 449.99, "url": null, "source": "CNN, 27 Nov" },
+        { "store": "Target", "sale": 299.99, "was": 449.99, "url": null, "source": "CNN, 27 Nov" }
+      ]
+    },
+    {
+      "id": "shark-navigator",
+      "name": "Shark Navigator Lift-Away Upright Vacuum (NV380)",
+      "category": "home",
+      "blurb": "Lift-away upright — detachable canister for stairs and tight spots.",
+      "signal": "STRONG",
+      "evidence": "Strong — $118, 41% under list.",
+      "source": "StealProfit / Fashlyst, 27 Nov 2026",
+      "stores": [
+        { "store": "Walmart", "sale": 118, "was": 199.99, "url": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055", "source": "Fashlyst, 27 Nov" }
+      ]
+    },
+    {
+      "id": "nespresso-vertuo-pop",
+      "name": "Nespresso Vertuo Pop by De'Longhi",
+      "category": "home",
+      "blurb": "Compact espresso maker with a coffee tasting set included.",
+      "signal": "STRONG",
+      "evidence": "Strong — $59 (Black); Gray and White are $84.97.",
+      "source": "Walmart listing, crawled 26 Nov 2026",
+      "stores": [
+        { "store": "Walmart", "sale": 59, "was": 119, "url": "https://www.walmart.com/ip/Nespresso-Vertuo-Pop-by-De-Longhi-Coffee-and-Espresso-Maker-with-Coffee-Tasting-Set-Black/2258193826", "note": "Black only; Gray and White $84.97", "source": "Walmart, crawled 26 Nov" }
+      ]
+    }
+  ]
+}

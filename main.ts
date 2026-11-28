@@ -1,43 +1,32 @@
-import { cp, mkdir, readdir, stat, writeFile } from "node:fs/promises";
-import { join, dirname } from "node:path";
+// FridayFinder v2 — entrypoint.
+//
+// Copies app/ and screenshots/ from this repository into the output
+// directory and writes /output/dossier.json with the kit's buildDossier,
+// exactly as the competition's scorer rebuilds it. Runs on Node 22 with
+// no install and no network. Both grader runs must write the same bytes,
+// so every step below is deterministic: fixed copy order, no timestamps.
+import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildDossier } from "./vendor/makefun-frontend.ts";
 
-const here = dirname(fileURLToPath(import.meta.url));
-const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)));
+const outDir = resolve(process.env.MAKEFUN_OUTPUT_DIR ?? "/output");
 
-async function copyTree(src, dest) {
-  await mkdir(dest, { recursive: true });
-  const entries = await readdir(src, { withFileTypes: true });
-  for (const entry of entries) {
-    const from = join(src, entry.name);
-    const to = join(dest, entry.name);
-    if (entry.isDirectory()) {
-      await copyTree(from, to);
-    } else if (entry.isFile()) {
-      await cp(from, to);
-    }
-  }
+function copyTree(src: string, dest: string): void {
+  mkdirSync(dest, { recursive: true });
+  cpSync(src, dest, { recursive: true });
 }
 
-async function main() {
-  await mkdir(outDir, { recursive: true });
-  await copyTree(join(here, "app"), join(outDir, "app"));
-  try {
-    const info = await stat(join(here, "screenshots"));
-    if (info.isDirectory()) {
-      await copyTree(join(here, "screenshots"), join(outDir, "screenshots"));
-    }
-  } catch {
-    await mkdir(join(outDir, "screenshots"), { recursive: true });
-  }
-  const dossier = await buildDossier(outDir, {
-    text_max_bytes: 163840,
-    screenshots: { max: 4, max_bytes: 262144 },
-    app_max_files: 993,
-    app_max_bytes: 16777216,
-  });
-  await writeFile(join(outDir, "dossier.json"), dossier);
-}
+rmSync(outDir, { recursive: true, force: true });
+mkdirSync(outDir, { recursive: true });
+copyTree(join(repoRoot, "app"), join(outDir, "app"));
+copyTree(join(repoRoot, "screenshots"), join(outDir, "screenshots"));
 
-await main();
+const dossier = buildDossier(outDir, {
+  text_max_bytes: 163840,
+  screenshots: { max: 4, max_bytes: 262144 },
+  app_max_files: 993,
+  app_max_bytes: 16777216,
+});
+writeFileSync(join(outDir, "dossier.json"), dossier);
