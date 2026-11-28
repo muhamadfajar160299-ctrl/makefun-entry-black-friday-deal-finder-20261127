@@ -5,7 +5,7 @@
 // exactly as the competition's scorer rebuilds it. Runs on Node 22 with
 // no install and no network. Both grader runs must write the same bytes,
 // so every step below is deterministic: fixed copy order, no timestamps.
-import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildDossier } from "./vendor/makefun-frontend.ts";
@@ -18,7 +18,6 @@ function copyTree(src: string, dest: string): void {
   cpSync(src, dest, { recursive: true });
 }
 
-rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
 copyTree(join(repoRoot, "app"), join(outDir, "app"));
 copyTree(join(repoRoot, "screenshots"), join(outDir, "screenshots"));
